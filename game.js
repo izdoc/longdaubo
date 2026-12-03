@@ -122,13 +122,13 @@ function renderRound() {
   if (state.awaiting) {
     const correct = picked === story.correct;
     feedback.className = `feedback ${correct ? "good" : "bad"}`;
-    $("feedback-title").textContent = correct ? "Trúng ý đàn bò! +100 điểm" : "Bị bò bắt bài! −1 mạng";
+    $("feedback-title").textContent = correct ? "Qua ải ngon lành! +100 điểm" : "Suýt qua ải! −1 mạng";
     $("feedback-text").textContent = story.options[picked][1];
     const takeaway = $("takeaway");
     const label = document.createElement("strong");
     label.textContent = "Mang đi làm. ";
     takeaway.replaceChildren(label, document.createTextNode(story.lesson));
-    $("continue").textContent = finished() ? "Xem kết quả" : "Gặp bò tiếp theo";
+    $("continue").textContent = finished() ? "Xem kết quả" : "Sang ải tiếp theo";
   }
 
   show(arena);
@@ -151,8 +151,8 @@ function choose(option, index) {
 function renderEnd() {
   const won = lives() > 0;
   $("end-icon").textContent = won ? "🏆" : "🐮";
-  $("end-title").textContent = won ? "Anh Long chốt kèo!" : "Đàn bò xin thắng ván này";
-  $("end-text").textContent = `${hits() * 100} điểm · ${hits()}/${state.picks.length} quyết định đúng · Đã gặp ${state.picks.length}/${stories.length} bò.`;
+  $("end-title").textContent = won ? "Anh Long chốt kèo!" : "Hẹn anh Long ván sau!";
+  $("end-text").textContent = `${hits() * 100} điểm · ${hits()}/${state.picks.length} quyết định đúng · Đã chơi ${state.picks.length}/${stories.length} ải.`;
   const review = $("review");
   review.replaceChildren();
   state.picks.forEach((pick, index) => {
