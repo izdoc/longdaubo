@@ -60,6 +60,7 @@ main { padding-block: 34px 26px; }
 .hero h1 span { display: block; color: var(--yellow); }
 .lede { max-width: 35ch; margin: 22px 0 27px; font-size: 1.12rem; line-height: 1.6; }
 .primary {
+  color: var(--ink);
   background: var(--orange);
   border: 2px solid var(--ink);
   border-radius: 10px;
