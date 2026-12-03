@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2a1748">
+  <meta name="description" content="Giúp anh Long đấu trí với đàn bò Bình Dương qua 8 tình huống tech và chuyển đổi số dành cho người làm business.">
+  <title>A LONG Đấu bò(s)</title>
+  <link rel="icon" href="./favicon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./stories.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell mast-inner">
+      <a class="wordmark" href="./"><span class="brand-icon" aria-hidden="true">🐮</span> A LONG Đấu bò(s)</a>
+      <div class="toolbar">
+        <button id="sound" class="sound" type="button" aria-pressed="false" aria-label="Âm thanh" title="Âm thanh">🔇</button>
+        <button id="open-book" class="book-button" type="button"><span aria-hidden="true">▤</span> Sổ tay</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="intro" aria-labelledby="title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> Bình Dương · Đấu trường chuyển đổi số</p>
+          <h1 id="title">A LONG <span>Đấu bò(s)</span></h1>
+          <p class="lede">Đàn bò đòi làm app, gắn AI rồi đưa hết lên mây. Giúp anh Long chọn nước đi để cả trại làm việc ngon lành.</p>
+          <div class="hero-actions">
+            <button type="button" id="start" class="primary"><span aria-hidden="true">▶</span> Vào sàn đấu</button>
+            <button type="button" id="resume" class="secondary on-dark" hidden>Chơi tiếp</button>
+          </div>
+          <p id="record" class="record" hidden></p>
+        </div>
+        <div class="hero-art">
+          <img src="./arena.webp" alt="Anh Long cầm laptop đối mặt đàn bò trong đấu trường truyện tranh">
+          <span class="speech" aria-hidden="true">Mua AI trước<br>tính sau nha?!</span>
+        </div>
+      </div>
+      <section class="rounds" aria-labelledby="rounds-title">
+        <div class="section-heading">
+          <h2 id="rounds-title">Đàn bò ra sân</h2>
+          <span>8 ải · Khoảng 10 phút</span>
+        </div>
+        <div id="round-list" class="round-list"></div>
+      </section>
+    </section>
+
+    <section id="arena" aria-labelledby="round-title" hidden>
+      <div class="hud">
+        <button id="home" class="secondary" type="button">Về sân chính</button>
+        <div class="hud-meters">
+          <span id="hearts"></span>
+          <span id="score"></span>
+        </div>
+      </div>
+      <progress id="progress" value="0" max="8" aria-label="Tiến độ vượt ải"></progress>
+      <div class="fight-layout">
+        <aside class="duel-art" aria-hidden="true">
+          <span id="boss-icon"></span>
+          <p id="boss-name"></p>
+          <div class="duel-art-strip"></div>
+        </aside>
+        <div class="fight">
+          <p id="round-label" class="eyebrow"></p>
+          <h2 id="round-title" tabindex="-1"></h2>
+          <p id="scene"></p>
+          <p id="question" class="question"></p>
+          <div id="answers" class="answers" role="group" aria-labelledby="question"></div>
+          <section id="feedback" class="feedback" hidden>
+            <h3 id="feedback-title" tabindex="-1"></h3>
+            <p id="feedback-text"></p>
+            <p id="takeaway"></p>
+            <button id="continue" type="button" class="primary"></button>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="end" class="end fight" aria-labelledby="end-title" hidden>
+      <div id="end-icon" aria-hidden="true"></div>
+      <h2 id="end-title" tabindex="-1"></h2>
+      <p id="end-text"></p>
+      <ul id="review"></ul>
+      <div class="end-actions">
+        <button id="retry" class="primary" type="button">Đấu lại</button>
+        <button id="end-home" class="secondary" type="button">Về sân chính</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">Một chuyến ghé trại bò hư cấu ở Bình Dương.</footer>
+
+  <dialog id="book" aria-labelledby="book-title">
+    <div class="dialog-head">
+      <h2 id="book-title">Sổ tay đi làm với tech</h2>
+      <form method="dialog"><button class="secondary" type="submit" autofocus>Đóng</button></form>
+    </div>
+    <div id="terms"></div>
+  </dialog>
+</body>
+</html>
